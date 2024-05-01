@@ -1,1 +1,1 @@
-The MAUD wiki is intended to provide tips and tricks for the use of MAUD - in part to compensate for the absence of a proper manual.
+The MAUD wiki is intended to provide tips and tricks for the use of MAUD - in part to compensate for the absence of a proper manual. If there are specific questions, feel free to email us - but no promises that we can add requested articles in a timely manner!!!
