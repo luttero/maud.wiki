@@ -1,1 +1,1 @@
-Welcome to the Maud wiki!
+The MAUD wiki is intended to provide tips and tricks for the use of MAUD - in part to compensate for the absence of a proper manual.
