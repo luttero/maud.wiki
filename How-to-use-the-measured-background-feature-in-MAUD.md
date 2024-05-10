@@ -1,7 +1,7 @@
 In some experimental setups background from e.g. sample environments can make the background for a diffraction experiment not suitable for modeling by polynomials. In these cases, a measured background can be used in addition to a polynomial background. This document describes the procedure for HIPPO data, but the procedure should work for other applications with slight variations.
 
 * In the Hippo wizard, load data files as usually plus a data file containing the measured background. Load the background data set first to save a few mouse clicks in the next step. As always, make sure for single pattern (5 rings instead of 45 panels) no histogram specific background parameters are defined. The "Treat rotations as separate datasets" option must NOT be checked. 
-* Edit each bank and check the "As background" flag for the background run in "Datafiles" for all of them. If the background file is the first file, it is automatically selected and one just has to check the "as background" checkbox and hit enter.
+* Edit each bank and check the "As background" flag for the background run in "Datafiles" for all of them. If the background file is the first file, it is automatically selected and one just has to check the "As background" checkbox and hit enter.
 * Add phase(s)
 * Calculate the pattern
 * Edit the Incident Intensity scale to value to bring data closer to calculated patterns for each dataset (_pd_proc_intensity_incident)
