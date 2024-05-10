@@ -4,7 +4,7 @@ In some experimental setups background from e.g. sample environments can make th
 * Edit each bank and check the "As background" flag for the background run in "Datafiles" for all of them. If the background file is the first file, it is automatically selected and one just has to check the "As background" checkbox and hit enter.
 * Add phase(s)
 * Calculate the pattern
-* Edit the Incident Intensity scale to value to bring data closer to calculated patterns for each dataset (_pd_proc_intensity_incident)
+* Edit the Incident Intensity scale (parameter _pd_proc_intensity_incident) to values bringing the experimental data closer to calculated patterns for each dataset 
 * For the background run, adjust the "Monitor counts" in "Datafiles" (_pd_meas_counts_monitor for the GDA object corresponding to background run) to roughly match the strength of the background peaks
 * In Parameter list, click Fix all parameters
 * Refine _pd_proc_intensity_incident, _pd_meas_counts_monitor for the background gda file. Free background but fix background polX for the background GDA if they are present in a 45 panel fit.
