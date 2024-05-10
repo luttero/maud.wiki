@@ -8,7 +8,8 @@ In some experimental setups background from e.g. sample environments can make th
 * Edit the Incident Intensity scale (parameter _pd_proc_intensity_incident) to values bringing the peak intensities above background in the experimental data closer to peak intensities above background in the calculated patterns for each dataset 
 * For the background run, adjust the "Monitor counts" in "Datafiles" (_pd_meas_counts_monitor for the GDA object corresponding to background run) to roughly match the strength of the background
 * In Parameter list, click Fix all parameters
-* Refine _pd_proc_intensity_incident, _pd_meas_counts_monitor for the background gda file. Free background but fix background polX for the background GDA if they are present in a 45 panel fit.
+* Refine _pd_proc_intensity_incident, _pd_meas_counts_monitor for the background gda file. 
+* Free background parameters but fix background parameters for the measured background dataset if they are present in a 45 panel texture fit.
 * Run refinement, should match background peaks.
 * From here on refinement strategy should be normal.
 
