@@ -3,6 +3,7 @@ In some experimental setups background from e.g. sample environments can make th
 * In the Hippo wizard, load data files as usually plus a data file containing the measured background. Load the background data set first to save a few mouse clicks in the next step. As always, make sure for single pattern (5 rings instead of 45 panels) no histogram specific background parameters are defined. The "Treat rotations as separate datasets" option must NOT be checked. 
 * Edit each bank and check the "As background" flag for the background run in "Datafiles" for all of them. If the background file is the first file, it is automatically selected and one just has to check the "As background" checkbox and hit enter.
 * Add phase(s)
+* Make sure in Graphic - Plot Options, the checkbox for "Subtract background" is NOT checked. "Plot background" may be checked.
 * Calculate the pattern
 * Edit the Incident Intensity scale (parameter _pd_proc_intensity_incident) to values bringing the experimental data closer to calculated patterns for each dataset 
 * For the background run, adjust the "Monitor counts" in "Datafiles" (_pd_meas_counts_monitor for the GDA object corresponding to background run) to roughly match the strength of the background peaks
