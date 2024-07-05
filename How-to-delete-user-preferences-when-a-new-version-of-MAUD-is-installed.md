@@ -4,4 +4,4 @@ New versions of MAUD may come with new sets of preferences. To ensure that the n
 ~/._maud
 ~/java/.userPrefs
 
-When starting Maud, a message "INFO: Created user preferences directory." should appear when starting from the terminal window.
+When starting Maud, a message "INFO: Created user preferences directory." should appear when starting from the terminal window. Another indication is that window size and previous folder locations were reset if the deletion was successful.
