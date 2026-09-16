@@ -1,4 +1,8 @@
-New versions of MAUD may come with new sets of preferences. To ensure that the new preferences are used and not those of a previous version, it is advisable to delete the old ones. On Linux, delete
+New versions of MAUD may come with new sets of preferences. To ensure that the new preferences are used and not those of a previous version, it is advisable to delete the old ones. During startup, in the console window, Maud outputs the version of the parameter such as
+
+Maud parameter file version: 3.0
+
+On Linux, delete
 
 ~/Documents/maud
 
